@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering Portfolio | Mechanical & CS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="background-grid"></div>
+
+    <nav class="navbar">
+        <div class="logo">PORTFOLIO</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#contact" class="cta-button">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Engineering the Future">Engineering the Future</h1>
+                <p class="subtitle">Mechanical Engineering & Computer Science Candidate</p>
+                <p class="tagline">Bridging the gap between hardware and software to solve complex global challenges.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">View Projects</a>
+                    <a href="#about" class="btn secondary">About Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <div class="about-text">
+                    <p>I am Wonjun Choi, a driven student with a passion for computer science. My journey involves a
+                        deep dive into
+                        both the physical world of mechanics and the logical world of computer science. I believe that
+                        the most impactful innovations happen at the intersection of these two fields.</p>
+                    <p>From building life-saving robots on a budget to founding non-profits that leverage AI for career
+                        development, I am committed to using technology for social good.</p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Core</h3>
+                        <p>Mechatronics, Systems Integration, FSM</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Languages</h3>
+                        <p>C++, Python, HTML/CSS, JavaScript</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Tools</h3>
+                        <p>CAD, Git, AI Integration</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <h2 class="section-title">Education & Awards</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">High School</div>
+                    <div class="timeline-content">
+                        <h3>Academic Achievements</h3>
+                        <ul class="achievement-list">
+                            <li>Korean Education Director’s Award - Outstanding Achievement in Korean Language Study
+                            </li>
+                            <li>Australian Maths Trust 2019 Maths Challenge - High Distinction (Year 9)</li>
+                            <li>Australian Maths Trust 2019 Maths Enrichment - Distinction (Year 9)</li>
+                            <li>President’s List</li>
+                            <li>Mu Alpha Theta Volunteering Tutor</li>
+                            <li>Phi Kappa Theta Member</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- ESLR Project -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Emergency Surf Lifesaving Robot (ESLR)</h3>
+                            <span class="badge">UNSW</span>
+                        </div>
+                        <p class="project-desc">Engineered a rescue robot under a strict $100 budget constraint as part
+                            of a 7-person team. Served as the bridge between mechanical and software sub-teams.</p>
+                        <ul class="tech-stack">
+                            <li>C++</li>
+                            <li>Mechatronics</li>
+                            <li>Systems Integration</li>
+                        </ul>
+                        <div class="project-details">
+                            <p><strong>Role:</strong> Integration Lead</p>
+                            <p><strong>Impact:</strong> Harmonized Depron hull design with custom C++ control logic;
+                                utilized collaborative decision matrices to resolve design conflicts.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CareerCraft AI -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>CareerCraft AI</h3>
+                            <span class="badge">Founder</span>
+                        </div>
+                        <p class="project-desc">Non-profit business leveraging AI to generate professional resumes. A
+                            tool designed to democratize access to professional career resources.</p>
+                        <ul class="tech-stack">
+                            <li>AI Integration</li>
+                            <li>Web Development</li>
+                            <li>Product Management</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Campus Compass -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Campus Compass</h3>
+                            <span class="badge">CPCC</span>
+                        </div>
+                        <p class="project-desc">A navigation tool for Central Piedmont Community College featuring
+                            resources, maps, and an AI Helper for personalized campus recommendations.</p>
+                        <ul class="tech-stack">
+                            <li>AI Recommendations</li>
+                            <li>UX/UI Design</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- GluoGuide -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>GluoGuide</h3>
+                            <span class="badge">Hackathon</span>
+                        </div>
+                        <p class="project-desc">Google - The Gemma 3n Impact Challenge Hackathon project.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="research" class="section">
+            <h2 class="section-title">Research Papers</h2>
+            <div class="research-grid">
+                <div class="research-card">
+                    <h3>Optimal Sensor Placement in Autonomous Vehicles</h3>
+                    <p class="research-subtitle">An Application of Multivariable Calculus</p>
+                    <p>Calculus 3 Research Paper exploring mathematical optimization for sensor efficiency.</p>
+                </div>
+                <div class="research-card">
+                    <h3>Optimizing Spacecraft Antenna Positioning</h3>
+                    <p class="research-subtitle">Under Power Constraints: A Lagrange Approach</p>
+                    <p>Calculus 3 Research Paper applying Lagrange multipliers to solve engineering constraints.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="leadership" class="section">
+            <h2 class="section-title">Leadership & Community</h2>
+            <div class="leadership-grid">
+                <div class="leadership-item">
+                    <h3>SGA Senator</h3>
+                    <p>Senate Lead and Event Coordinator. Managed club hearings and approvals.</p>
+                </div>
+                <div class="leadership-item">
+                    <h3>CPCC STEM Asian STEM Alliance</h3>
+                    <p>Founder. Fostering community and support for Asian students in STEM.</p>
+                </div>
+                <div class="leadership-item">
+                    <h3>STEM Tank Season 7</h3>
+                    <p>Finalist. Demonstrated innovation and technical presentation skills.</p>
+                </div>
+                <div class="leadership-item">
+                    <h3>Community Service</h3>
+                    <p>Science Lab Assistant for Elementary Students. Teaching and inspiring the next generation.</p>
+                </div>
+                <div class="leadership-item">
+                    <h3>CPCC STEM & CS Clubs</h3>
+                    <p>Active Member. Engaging with peers to further technical knowledge.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title">Get In Touch</h2>
+            <p>Ready to collaborate or discuss engineering challenges?</p>
+            <a href="mailto:wonjoon0416@gmail.com" class="btn primary">Email Me</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Portfolio. Built with precision.</p>
+    </footer>
+</body>
+
+</html>
